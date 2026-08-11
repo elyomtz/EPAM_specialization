@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|c:\\users\\elyom\\documents\\elyofiles\\epam\\specialization\\module04\\pageobjectpattern\\task_pageobjectpattern\\pages\\searchforkeywords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|solutionrelative:pages\\searchforkeywords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|c:\\users\\elyom\\documents\\elyofiles\\epam\\specialization\\module04\\pageobjectpattern\\task_pageobjectpattern\\pages\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|solutionrelative:pages\\basepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|c:\\users\\elyom\\documents\\elyofiles\\epam\\specialization\\module04\\pageobjectpattern\\task_pageobjectpattern\\pages\\filedownload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|solutionrelative:pages\\filedownload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|c:\\users\\elyom\\documents\\elyofiles\\epam\\specialization\\module04\\pageobjectpattern\\task_pageobjectpattern\\pages\\articlematches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|solutionrelative:pages\\articlematches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|c:\\users\\elyom\\documents\\elyofiles\\epam\\specialization\\module04\\pageobjectpattern\\task_pageobjectpattern\\tests\\epamtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|solutionrelative:tests\\epamtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|c:\\users\\elyom\\documents\\elyofiles\\epam\\specialization\\module04\\pageobjectpattern\\task_pageobjectpattern\\pages\\searchremotejob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|solutionrelative:pages\\searchremotejob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|c:\\users\\elyom\\documents\\elyofiles\\epam\\specialization\\module04\\pageobjectpattern\\task_pageobjectpattern\\driver\\driverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|solutionrelative:driver\\driverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|c:\\users\\elyom\\documents\\elyofiles\\epam\\specialization\\module04\\pageobjectpattern\\task_pageobjectpattern\\configuration\\testsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|solutionrelative:configuration\\testsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|c:\\users\\elyom\\documents\\elyofiles\\epam\\specialization\\module04\\pageobjectpattern\\task_pageobjectpattern\\configuration\\configurationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|solutionrelative:configuration\\configurationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|c:\\users\\elyom\\documents\\elyofiles\\epam\\specialization\\module04\\pageobjectpattern\\task_pageobjectpattern\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|c:\\users\\elyom\\documents\\elyofiles\\epam\\specialization\\module04\\pageobjectpattern\\task_pageobjectpattern\\task_pageobjectpattern.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E57EF8DD-808C-48C4-9B20-179C4AD89DA3}|Task_PageObjectPattern.csproj|solutionrelative:task_pageobjectpattern.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 120,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 654,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConfigurationManager.cs",
+              "DocumentMoniker": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Configuration\\ConfigurationManager.cs",
+              "RelativeDocumentMoniker": "Configuration\\ConfigurationManager.cs",
+              "ToolTip": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Configuration\\ConfigurationManager.cs",
+              "RelativeToolTip": "Configuration\\ConfigurationManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T06:37:22.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EpamTests.cs",
+              "DocumentMoniker": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Tests\\EpamTests.cs",
+              "RelativeDocumentMoniker": "Tests\\EpamTests.cs",
+              "ToolTip": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Tests\\EpamTests.cs",
+              "RelativeToolTip": "Tests\\EpamTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T20:01:03.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SearchForKeywords.cs",
+              "DocumentMoniker": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Pages\\SearchForKeywords.cs",
+              "RelativeDocumentMoniker": "Pages\\SearchForKeywords.cs",
+              "ToolTip": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Pages\\SearchForKeywords.cs",
+              "RelativeToolTip": "Pages\\SearchForKeywords.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAuwEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T23:24:21.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BasePage.cs",
+              "DocumentMoniker": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Pages\\BasePage.cs",
+              "RelativeDocumentMoniker": "Pages\\BasePage.cs",
+              "ToolTip": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Pages\\BasePage.cs",
+              "RelativeToolTip": "Pages\\BasePage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T02:33:15.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TestSettings.cs",
+              "DocumentMoniker": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Configuration\\TestSettings.cs",
+              "RelativeDocumentMoniker": "Configuration\\TestSettings.cs",
+              "ToolTip": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Configuration\\TestSettings.cs",
+              "RelativeToolTip": "Configuration\\TestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T06:37:37.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Task_PageObjectPattern",
+              "DocumentMoniker": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Task_PageObjectPattern.csproj",
+              "RelativeDocumentMoniker": "Task_PageObjectPattern.csproj",
+              "ToolTip": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Task_PageObjectPattern.csproj",
+              "RelativeToolTip": "Task_PageObjectPattern.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-10T06:36:50.327Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 342,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FileDownload.cs",
+              "DocumentMoniker": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Pages\\FileDownload.cs",
+              "RelativeDocumentMoniker": "Pages\\FileDownload.cs",
+              "ToolTip": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Pages\\FileDownload.cs",
+              "RelativeToolTip": "Pages\\FileDownload.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T23:22:45.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SearchRemoteJob.cs",
+              "DocumentMoniker": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Pages\\SearchRemoteJob.cs",
+              "RelativeDocumentMoniker": "Pages\\SearchRemoteJob.cs",
+              "ToolTip": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Pages\\SearchRemoteJob.cs",
+              "RelativeToolTip": "Pages\\SearchRemoteJob.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T00:19:07.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DriverFactory.cs",
+              "DocumentMoniker": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Driver\\DriverFactory.cs",
+              "RelativeDocumentMoniker": "Driver\\DriverFactory.cs",
+              "ToolTip": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Driver\\DriverFactory.cs",
+              "RelativeToolTip": "Driver\\DriverFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T02:32:44.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-10T04:59:59.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ArticleMatches.cs",
+              "DocumentMoniker": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Pages\\ArticleMatches.cs",
+              "RelativeDocumentMoniker": "Pages\\ArticleMatches.cs",
+              "ToolTip": "C:\\Users\\elyom\\Documents\\ElyoFiles\\EPAM\\Specialization\\Module04\\PageObjectPattern\\Task_PageObjectPattern\\Pages\\ArticleMatches.cs",
+              "RelativeToolTip": "Pages\\ArticleMatches.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T01:37:38.224Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
