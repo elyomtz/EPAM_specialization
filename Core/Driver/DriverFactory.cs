@@ -12,32 +12,21 @@ namespace Task_TAF.Core.DriverFactory
 
         public static IWebDriver InitDriver()
         {
-            string browser = ConfigurationManager.Settings.Browser;
+            var downloadFolder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Downloads");
+            var chromeOptions = new ChromeOptions();
+            chromeOptions.AddUserProfilePreference("download.default_directory", downloadFolder);
+            chromeOptions.AddUserProfilePreference("download.prompt_for_download", false);
+            chromeOptions.AddUserProfilePreference("download.directory_upgrade", true);
+            chromeOptions.AddUserProfilePreference("plugins.always_open_pdf_externally", true);
+            chromeOptions.AddUserProfilePreference("safebrowsing.enabled", true);
 
-            switch (browser.ToLower())
+            driver = ConfigurationManager.Settings.Browser switch
             {
-                case "chrome":
-                    var downloadFolder = ConfigurationManager.Settings.DownloadPath;
-                    var chromeOptions = new ChromeOptions();
-                    chromeOptions.AddUserProfilePreference("download.default_directory", downloadFolder);
-                    chromeOptions.AddUserProfilePreference("download.prompt_for_download", false);
-                    chromeOptions.AddUserProfilePreference("download.directory_upgrade", true);
-                    chromeOptions.AddUserProfilePreference("plugins.always_open_pdf_externally", true);
-                    chromeOptions.AddUserProfilePreference("safebrowsing.enabled", true);
-                    driver = new ChromeDriver(chromeOptions);
-                    break;
-
-                case "edge":
-                    driver = new EdgeDriver();
-                    break;
-
-                case "firefox":
-                    driver = new FirefoxDriver();
-                    break;
-
-                default:
-                    throw new ArgumentException("Unsopported browser");
-            }
+                BrowserType.Chrome => new ChromeDriver(chromeOptions),
+                BrowserType.Edge => new EdgeDriver(),
+                BrowserType.Firefox => new FirefoxDriver(),
+                _ => throw new ArgumentException($"Unsupported browser: {ConfigurationManager.Settings.Browser}")
+            };
 
             driver.Manage().Window.Maximize();
             return driver;

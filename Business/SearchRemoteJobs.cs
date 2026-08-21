@@ -8,13 +8,13 @@ namespace Task_TAF.Business
     public class SearchRemoteJobs
     {
         private readonly IWebDriver driver;
-        private readonly EpamPage_SearchRemoteJobs searchRemoteJobs;
+        private readonly Core.Pages.SearchRemoteJobs searchRemoteJobs;
         private readonly ILog logger = LoggerManager.Create<FileDownload>();
 
         public SearchRemoteJobs(IWebDriver driver)
         {
             this.driver = driver;
-            searchRemoteJobs = new EpamPage_SearchRemoteJobs(driver);
+            searchRemoteJobs = new Core.Pages.SearchRemoteJobs(driver);
         }
 
         public bool SearchRemoteJobsService(string country, string programmingLanguage) 

@@ -8,13 +8,13 @@ namespace Task_TAF.Business
     public class SearchKeywords
     {
         private readonly IWebDriver driver;
-        private readonly EpamPage_SearchKeywords searchKeywords;
+        private readonly Core.Pages.SearchKeywords searchKeywords;
         private readonly ILog logger = LoggerManager.Create<FileDownload>();
 
         public SearchKeywords(IWebDriver driver)
         {
             this.driver = driver;
-            searchKeywords = new EpamPage_SearchKeywords(driver);
+            searchKeywords = new Core.Pages.SearchKeywords(driver);
         }
 
         public void SearchKeywordsService(string keyword1, string keyword2, string keyword3)

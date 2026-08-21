@@ -4,9 +4,9 @@ using System.Text.RegularExpressions;
 
 namespace Task_TAF.Core.Pages
 {
-    public class EpamPage_ReadArticles : BasePage
+    public class ReadArticles : BasePage
     {
-        public EpamPage_ReadArticles(IWebDriver driver) : base(driver)
+        public ReadArticles(IWebDriver driver) : base(driver)
         {
         }
 

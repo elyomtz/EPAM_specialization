@@ -8,13 +8,13 @@ namespace Task_TAF.Business
     public class FileDownload
     {
         private readonly IWebDriver driver;
-        private readonly EpamPage_FileDownload fileDownload;
+        private readonly Core.Pages.FileDownload fileDownload;
         private readonly ILog logger = LoggerManager.Create<FileDownload>();
 
         public FileDownload(IWebDriver driver)
         {
             this.driver = driver;
-            fileDownload = new EpamPage_FileDownload(driver);
+            fileDownload = new Core.Pages.FileDownload(driver);
         }
 
         public void FileDownloadService() 

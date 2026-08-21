@@ -8,13 +8,13 @@ namespace Task_TAF.Business
     public class ReadArticles
     {
         private readonly IWebDriver driver;
-        private readonly EpamPage_ReadArticles readArticles;
+        private readonly Core.Pages.ReadArticles readArticles;
         private readonly ILog logger = LoggerManager.Create<FileDownload>();
 
         public ReadArticles(IWebDriver driver)
         {
             this.driver = driver;
-            readArticles = new EpamPage_ReadArticles(driver);
+            readArticles = new Core.Pages.ReadArticles(driver);
         }
 
         public List<string> ReadArticlesService(int clicks) 

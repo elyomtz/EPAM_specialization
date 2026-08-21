@@ -5,19 +5,19 @@ using Task_TAF.Core.Logger;
 
 namespace Task_TAF.Core.Pages
 {
-    public class EpamPage_FileDownload : BasePage
+    public class FileDownload : BasePage
     {
-        public EpamPage_FileDownload(IWebDriver driver) : base(driver)
+        public FileDownload(IWebDriver driver) : base(driver)
         {
         }
 
-        private readonly By fileLink = By.XPath("//a[contains(@href,'Code-Of-Conduct')]");
+        private readonly By fileLink = By.XPath("//a[contains(@href,'code-of-')]");
         private readonly By cookiesBtn = By.Id("onetrust-accept-btn-handler");
-        private readonly ILog logger = LoggerManager.Create<EpamPage_FileDownload>();
+        private readonly ILog logger = LoggerManager.Create<FileDownload>();
 
         public void DownloadFile(IWebDriver driver)
         {
-            var folder = ConfigurationManager.Settings.DownloadPath;
+            var folder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Downloads");
 
             if (!Directory.Exists(folder))
             {
@@ -25,13 +25,13 @@ namespace Task_TAF.Core.Pages
             }
 
             WaitAndClick(cookiesBtn);
-            Click(fileLink);
-            Click(fileLink);
+            WaitAndClick(fileLink);
+            WaitAndClick(fileLink);
         }
 
         public void WaitForFile()
         {
-            var folder = ConfigurationManager.Settings.DownloadPath;
+            var folder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Downloads");
             var fileName = ConfigurationManager.Settings.FileName;
             var timeout = ConfigurationManager.Settings.TimeoutSeconds;
 
@@ -53,7 +53,7 @@ namespace Task_TAF.Core.Pages
 
         public bool FileExists()
         {
-            var folder = ConfigurationManager.Settings.DownloadPath;
+            var folder = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Downloads");
             var fileName = ConfigurationManager.Settings.FileName;
             var result = File.Exists(Path.Combine(folder, fileName));
             if (!result)

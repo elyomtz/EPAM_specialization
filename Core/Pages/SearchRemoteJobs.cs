@@ -5,9 +5,9 @@ using Task_TAF.Core.Logger;
 
 namespace Task_TAF.Core.Pages
 {
-    public class EpamPage_SearchRemoteJobs : BasePage
+    public class SearchRemoteJobs : BasePage
     {
-        public EpamPage_SearchRemoteJobs(IWebDriver driver) : base(driver) 
+        public SearchRemoteJobs(IWebDriver driver) : base(driver) 
         { 
         }
 
@@ -21,7 +21,7 @@ namespace Task_TAF.Core.Pages
         private readonly By resultElements = By.CssSelector("[class*='JobCard_labelLink']");
         private readonly By headerElement = By.TagName("h1");
         private readonly By jobDetails = By.CssSelector("[class*='JobDetails_firstSkill']");
-        private readonly ILog logger = LoggerManager.Create<EpamPage_SearchRemoteJobs>();
+        private readonly ILog logger = LoggerManager.Create<SearchRemoteJobs>();
 
         public void ClickOnCareers()
         {
